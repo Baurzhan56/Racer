@@ -2,20 +2,28 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net6.0-windows</TargetFramework>
+    <TargetFramework>net9.0-windows7.0</TargetFramework>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="help.chm" />
+    <Compile Remove="audio\**" />
+    <EmbeddedResource Remove="audio\**" />
+    <None Remove="audio\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Remove="Resources\Coin.png" />
+    <None Remove="Resources\get-low.wav" />
     <None Remove="Resources\mainCar1.png" />
     <None Remove="Resources\mainCar2.png" />
     <None Remove="Resources\mainCar3.png" />
     <None Remove="Resources\mainCar4.png" />
     <None Remove="Resources\RacingFlag.png" />
+    <None Remove="Resources\run.wav" />
+    <None Remove="Resources\taxi.wav" />
     <None Remove="Resources\towardsCar1.png" />
     <None Remove="Resources\towardsCar2.png" />
     <None Remove="Resources\towardsCar3.png" />
@@ -24,9 +32,19 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="help.chm">
+    <EmbeddedResource Include="Resources\get-low.wav">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\run.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\taxi.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 
   <ItemGroup>

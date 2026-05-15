@@ -9,6 +9,3 @@ Main menu
 GamePlay
 
 ![image](https://github.com/JosefDzeranov/RaceGame/assets/20397678/028f970d-4674-44b1-931f-c548a51edc55)
-"# FrogWinformGame" 
-"# Racer" 
-"# Racer" 
